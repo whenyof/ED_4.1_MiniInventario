@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Salidas de compilacion
+out/
+build/
+target/
+*.class
+
+# Sistema
+.DS_Store
+Thumbs.db
